@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SSV Study Hub — learn, stay motivated, and discover inspiring leaders.">
+<title>SSV Study Hub</title>
+<style>
+:root{--navy:#14213d;--blue:#2563eb;--gold:#fca311;--paper:#f6f8fc;--ink:#172033;--muted:#64748b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:5;box-shadow:0 3px 14px #0002}
+.nav{max-width:1100px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:1px}.logo span{color:var(--gold)}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-size:.94rem}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(120deg,#14213d,#1d4ed8);color:white;padding:76px 22px}
+.hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.4fr .8fr;gap:32px;align-items:center}
+.eyebrow{color:#ffd166;font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.8rem}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.08;margin:12px 0}
+.hero p{font-size:1.1rem;color:#e2e8f0;max-width:600px}
+.hero-card{background:#ffffff17;border:1px solid #ffffff38;border-radius:22px;padding:26px;text-align:center}
+.hero-card .big{font-size:4rem}.hero-card h3{margin:4px 0}
+.btn{display:inline-block;background:var(--gold);color:#172033;padding:12px 19px;border-radius:10px;text-decoration:none;font-weight:700;margin-top:12px}
+main{max-width:1100px;margin:auto;padding:46px 22px}
+.section-head{margin-bottom:22px}.section-head h2{font-size:2rem;margin:0}.section-head p{margin:5px 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border-radius:17px;padding:22px;box-shadow:0 5px 22px #1720330c;border:1px solid #e8edf5}
+.card .icon{font-size:2rem}.card h3{margin:8px 0 5px}.card p{color:var(--muted);margin:0}
+.card a{display:inline-block;margin-top:13px;color:var(--blue);font-weight:700;text-decoration:none}
+.feature{background:#eaf1ff;border-radius:20px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;margin-top:34px}
+.quote{font-size:1.35rem;font-weight:700;color:var(--navy)}
+.leader-list{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.leader{background:white;border-radius:16px;padding:20px;border-left:5px solid var(--gold)}
+.leader h3{margin:0 0 5px}.leader p{margin:0;color:var(--muted)}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+input{padding:12px 14px;border:1px solid #cbd5e1;border-radius:10px;font-size:1rem;max-width:360px;width:100%}
+footer{background:var(--navy);color:#cbd5e1;text-align:center;padding:26px 18px;margin-top:20px}
+footer strong{color:white}
+@media(max-width:760px){.hero-inner,.feature{grid-template-columns:1fr}.grid,.leader-list{grid-template-columns:1fr 1fr}.nav{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.grid,.leader-list{grid-template-columns:1fr}nav{gap:12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="logo">SSV<span>.</span>COM</div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#study">Study</a><a href="#youtube">YouTube</a>
+      <a href="#motivation">Motivation</a><a href="#leaders">Leaders</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Learn • Grow • Achieve</div>
+      <h1>Your ideas.<br>Your future.</h1>
+      <p>Welcome to SSV Study Hub — a place for helpful study topics, learning videos, positive motivation, and stories of great leaders.</p>
+      <a class="btn" href="#study">Start exploring</a>
+    </div>
+    <div class="hero-card">
+      <div class="big">🚀</div>
+      <h3>Small steps. Big dreams.</h3>
+      <p>Learn something new every day.</p>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section id="study">
+    <div class="section-head"><h2>📚 Study Corner</h2><p>Build your knowledge one topic at a time.</p></div>
+    <div class="tools"><input id="search" type="search" placeholder="Search study topics…" aria-label="Search study topics"></div>
+    <div class="grid" id="studyCards" style="margin-top:18px">
+      <article class="card" data-search="science experiments facts"><div class="icon">🔬</div><h3>Science</h3><p>Explore nature, space, inventions, and how things work.</p><a href="https://www.khanacademy.org/science" target="_blank" rel="noopener">Explore science ↗</a></article>
+      <article class="card" data-search="mathematics maths numbers"><div class="icon">➗</div><h3>Mathematics</h3><p>Practise numbers, fractions, shapes, and problem-solving.</p><a href="https://www.khanacademy.org/math" target="_blank" rel="noopener">Practise maths ↗</a></article>
+      <article class="card" data-search="english reading grammar language"><div class="icon">📖</div><h3>English</h3><p>Improve vocabulary, reading, grammar, and writing.</p><a href="https://learnenglish.britishcouncil.org/" target="_blank" rel="noopener">Learn English ↗</a></article>
+      <article class="card" data-search="history civilization past"><div class="icon">🏛️</div><h3>History</h3><p>Discover ancient civilizations and important events.</p><a href="https://www.britannica.com/" target="_blank" rel="noopener">Discover history ↗</a></article>
+      <article class="card" data-search="geography earth maps countries"><div class="icon">🌍</div><h3>Geography</h3><p>Learn about countries, maps, oceans, and our planet.</p><a href="https://education.nationalgeographic.org/" target="_blank" rel="noopener">Explore Earth ↗</a></article>
+      <article class="card" data-search="general knowledge quiz facts"><div class="icon">💡</div><h3>General Knowledge</h3><p>Grow your curiosity with useful facts and questions.</p><a href="https://www.britannica.com/kids" target="_blank" rel="noopener">Learn new facts ↗</a></article>
+    </div>
+    <p id="noResults" style="display:none;color:#64748b">No topics found. Try another word.</p>
+  </section>
+
+  <section class="feature" id="youtube">
+    <div><div class="eyebrow" style="color:#2563eb">Watch • Understand • Revise</div><h2>▶️ SSV on YouTube</h2><p>Use this space for your channel's lessons, short explanations, study tips, and educational videos.</p><a class="btn" href="https://www.youtube.com/" target="_blank" rel="noopener">Visit YouTube</a></div>
+    <div class="card"><h3>Channel video area</h3><p>When your channel is ready, replace this box with your channel link or embed your favourite educational video here.</p><p style="font-size:.9rem;margin-top:12px">Tip: Add videos that you made or have permission to share.</p></div>
+  </section>
+
+  <section id="motivation" style="margin-top:42px">
+    <div class="section-head"><h2>🌟 Daily Motivation</h2><p>A little encouragement for your learning journey.</p></div>
+    <div class="card"><div class="quote" id="quote">“Great things are done by a series of small things brought together.”</div><p style="margin-top:8px;color:#64748b" id="quoteAuthor">— Vincent van Gogh</p><button class="btn" id="newQuote" type="button" style="border:0;cursor:pointer">New motivation</button></div>
+  </section>
+
+  <section id="leaders" style="margin-top:42px">
+    <div class="section-head"><h2>🏅 Great Leaders</h2><p>Learn from people who made a difference.</p></div>
+    <div class="leader-list">
+      <article class="leader"><h3>Dr. A.P.J. Abdul Kalam</h3><p>Scientist and former President of India, remembered for encouraging young people to dream and learn.</p></article>
+      <article class="leader"><h3>Mahatma Gandhi</h3><p>Leader of India's independence movement, known for his philosophy of non-violence.</p></article>
+      <article class="leader"><h3>Nelson Mandela</h3><p>South African leader who worked against apartheid and became a symbol of equality.</p></article>
+      <article class="leader"><h3>Marie Curie</h3><p>Scientist whose pioneering research helped shape the study of radioactivity.</p></article>
+      <article class="leader"><h3>Kalpana Chawla</h3><p>Indian-born astronaut who inspired many students to explore science and space.</p></article>
+      <article class="leader"><h3>Martin Luther King Jr.</h3><p>American civil rights leader who advocated equality through non-violent action.</p></article>
+    </div>
+  </section>
+</main>
+<footer><strong>SSV Study Hub</strong><br>Learn with curiosity. Grow with confidence.<br><small>© 2026 SSV Study Hub • Made for learning</small></footer>
+<script>
+const quotes=[
+  ['“The secret of getting ahead is getting started.”','— Mark Twain'],
+  ['“It always seems impossible until it is done.”','— Nelson Mandela'],
+  ['“Great things are done by a series of small things brought together.”','— Vincent van Gogh'],
+  ['“Learning never exhausts the mind.”','— Leonardo da Vinci']
+];
+document.getElementById('newQuote').addEventListener('click',()=>{
+  const q=quotes[Math.floor(Math.random()*quotes.length)];
+  document.getElementById('quote').textContent=q[0];
+  document.getElementById('quoteAuthor').textContent=q[1];
+});
+document.getElementById('search').addEventListener('input',e=>{
+  const term=e.target.value.toLowerCase();let shown=0;
+  document.querySelectorAll('#studyCards .card').forEach(card=>{
+    const match=(card.dataset.search+' '+card.innerText).toLowerCase().includes(term);
+    card.style.display=match?'':'none';if(match)shown++;
+  });
+  document.getElementById('noResults').style.display=shown?'none':'block';
+});
+</script>
+</body>
+</html>
